@@ -1,0 +1,259 @@
+mon: # 2026-12-07
+- meal: Chicken Burrito
+  time: breakfast
+  image: 
+    https://qnlcyahsjuladxeiehcq.supabase.co/storage/v1/object/public/new-meal-images/WEB/Chicken%20Burrito.JPG
+  macros:
+    calories: 398
+    protein: 22
+    carbs: 37
+    fat: 17
+- meal: Tandori Beef & Couscous
+  time: lunch
+  image: 
+    https://qnlcyahsjuladxeiehcq.supabase.co/storage/v1/object/public/new-meal-images/WEB/Tandori%20Beef%20&%20Couscous.JPG
+  macros:
+    calories: 645
+    protein: 42
+    carbs: 54
+    fat: 26
+- meal: Smoked Salmon Pasta
+  time: dinner
+  image: 
+    https://qnlcyahsjuladxeiehcq.supabase.co/storage/v1/object/public/new-meal-images/WEB/Smoked%20Salmon%20Pasta.JPG
+  macros:
+    calories: 628
+    protein: 28
+    carbs: 66
+    fat: 27
+- meal: Beef Burrito
+  time: snack
+  image: 
+    https://qnlcyahsjuladxeiehcq.supabase.co/storage/v1/object/public/new-meal-images/WEB/Beef%20Burrito.JPG
+  macros:
+    calories: 430
+    protein: 22
+    carbs: 37
+    fat: 20
+tue: # 2026-12-08
+- meal: Raspberry & Quark
+  time: breakfast
+  image: 
+    https://qnlcyahsjuladxeiehcq.supabase.co/storage/v1/object/public/new-meal-images/WEB/Raspberry%20&%20Quark.JPG
+  macros:
+    calories: 289
+    protein: 24
+    carbs: 28
+    fat: 7
+- meal: Teriyaki Salmon & Rice
+  time: lunch
+  image: 
+    https://qnlcyahsjuladxeiehcq.supabase.co/storage/v1/object/public/new-meal-images/WEB/Teriyaki%20Salmon%20&%20Rice.JPG
+  macros:
+    calories: 681
+    protein: 37
+    carbs: 68
+    fat: 27
+- meal: Butter Chicken
+  time: dinner
+  image: 
+    https://qnlcyahsjuladxeiehcq.supabase.co/storage/v1/object/public/new-meal-images/WEB/Butter%20Chicken.JPG
+  macros:
+    calories: 653
+    protein: 49
+    carbs: 70
+    fat: 18
+- meal: Apple Delight
+  time: snack
+  image: 
+    https://qnlcyahsjuladxeiehcq.supabase.co/storage/v1/object/public/new-meal-images/WEB/Apple%20Delight.JPG
+  macros:
+    calories: 489
+    protein: 27
+    carbs: 61
+    fat: 13
+wed: # 2026-12-09
+- meal: Choco Peanut Oats
+  time: breakfast
+  image: 
+    https://qnlcyahsjuladxeiehcq.supabase.co/storage/v1/object/public/new-meal-images/WEB/Choco%20Peanut%20Oats.JPG
+  macros:
+    calories: 440
+    protein: 25
+    carbs: 43
+    fat: 16
+- meal: Tomato Beef Pasta
+  time: lunch
+  image: 
+    https://qnlcyahsjuladxeiehcq.supabase.co/storage/v1/object/public/new-meal-images/WEB/Tomato%20Beef%20Pasta.JPG
+  macros:
+    calories: 536
+    protein: 31
+    carbs: 56
+    fat: 19
+- meal: Tofu & Chickpeas
+  time: dinner
+  image: 
+    https://qnlcyahsjuladxeiehcq.supabase.co/storage/v1/object/public/new-meal-images/WEB/Tofu%20&%20Chickpeas.JPG
+  macros:
+    calories: 648
+    protein: 40
+    carbs: 53
+    fat: 28
+- meal: Oreo Protein Oats
+  time: snack
+  image: 
+    https://qnlcyahsjuladxeiehcq.supabase.co/storage/v1/object/public/new-meal-images/WEB/Oreo%20Protein%20Oats.JPG
+  macros:
+    calories: 484
+    protein: 26
+    carbs: 63
+    fat: 12
+thu: # 2026-12-10
+- meal: Mexican Pork Burrito
+  time: breakfast
+  image: 
+    https://qnlcyahsjuladxeiehcq.supabase.co/storage/v1/object/public/new-meal-images/WEB/Mexican%20Pork%20Burrito.JPG
+  macros:
+    calories: 416
+    protein: 21
+    carbs: 38
+    fat: 19
+- meal: Spicy Salmon & Quinoa
+  time: lunch
+  image: 
+    https://qnlcyahsjuladxeiehcq.supabase.co/storage/v1/object/public/new-meal-images/WEB/Spicy%20Salmon%20&%20Quinoa.JPG
+  macros:
+    calories: 703
+    protein: 41
+    carbs: 58
+    fat: 33
+- meal: Beef & Noodles
+  time: dinner
+  image: 
+    https://qnlcyahsjuladxeiehcq.supabase.co/storage/v1/object/public/new-meal-images/WEB/Beef%20&%20Noodles.JPG
+  macros:
+    calories: 608
+    protein: 36
+    carbs: 50
+    fat: 27
+- meal: Strawberry Rice Porridge
+  time: snack
+  image: 
+    https://qnlcyahsjuladxeiehcq.supabase.co/storage/v1/object/public/new-meal-images/WEB/Strawberry%20Rice%20Porridge.JPG
+  macros:
+    calories: 374
+    protein: 16
+    carbs: 47
+    fat: 13
+fri: # 2026-12-11
+- meal: Blueberry & Banana Oats
+  time: breakfast
+  image: 
+    https://qnlcyahsjuladxeiehcq.supabase.co/storage/v1/object/public/new-meal-images/WEB/Blueberry%20&%20Banana%20Oats.JPG
+  macros:
+    calories: 480
+    protein: 26
+    carbs: 68
+    fat: 8
+- meal: Beef & Sweet Potato
+  time: lunch
+  image: 
+    https://qnlcyahsjuladxeiehcq.supabase.co/storage/v1/object/public/new-meal-images/WEB/Beef%20&%20Sweet%20Potato.JPG
+  macros:
+    calories: 593
+    protein: 39
+    carbs: 34
+    fat: 30
+- meal: Chili Con Carne
+  time: dinner
+  image: 
+    https://qnlcyahsjuladxeiehcq.supabase.co/storage/v1/object/public/new-meal-images/WEB/Chili%20Con%20Carne.JPG
+  macros:
+    calories: 622
+    protein: 31
+    carbs: 82
+    fat: 14
+- meal: Mango Rice Porridge
+  time: snack
+  image: 
+    https://qnlcyahsjuladxeiehcq.supabase.co/storage/v1/object/public/new-meal-images/WEB/Mango%20Rice%20Porridge.JPG
+  macros:
+    calories: 409
+    protein: 14
+    carbs: 44
+    fat: 19
+sat: # 2026-12-12
+- meal: Raspberry Chocolate Porridge
+  time: breakfast
+  image: 
+    https://qnlcyahsjuladxeiehcq.supabase.co/storage/v1/object/public/new-meal-images/WEB/Raspberry%20Chocolate%20Oats.JPG
+  macros:
+    calories: 388
+    protein: 21
+    carbs: 51
+    fat: 9
+- meal: Creamy Tomato Beef Rigatoni
+  time: lunch
+  image: 
+    https://qnlcyahsjuladxeiehcq.supabase.co/storage/v1/object/public/new-meal-images/WEB/Creamy%20Tomato%20Beef%20Rigatoni.JPG
+  macros:
+    calories: 584
+    protein: 32
+    carbs: 59
+    fat: 22
+- meal: Lasagnette
+  time: dinner
+  image: 
+    https://qnlcyahsjuladxeiehcq.supabase.co/storage/v1/object/public/new-meal-images/WEB/Lasagnette.JPG
+  macros:
+    calories: 706
+    protein: 41
+    carbs: 52
+    fat: 34
+- meal: Orange Mousse & Dark Chocolate
+  time: snack
+  image: 
+    https://qnlcyahsjuladxeiehcq.supabase.co/storage/v1/object/public/new-meal-images/WEB/Orange%20Mousse%20&%20Dark%20Chocolate.JPG
+  macros:
+    calories: 422
+    protein: 21
+    carbs: 31
+    fat: 22
+sun: # 2026-12-13
+- meal: Cherry Quark & Oats
+  time: breakfast
+  image: 
+    https://qnlcyahsjuladxeiehcq.supabase.co/storage/v1/object/public/new-meal-images/WEB/Cherry%20Quark%20&%20Oats.JPG
+  macros:
+    calories: 322
+    protein: 24
+    carbs: 45
+    fat: 4
+- meal: Sweet & Sour Chicken
+  time: lunch
+  image: 
+    https://qnlcyahsjuladxeiehcq.supabase.co/storage/v1/object/public/new-meal-images/WEB/Sweet%20&%20Sour%20Chicken.JPG
+  macros:
+    calories: 647
+    protein: 44
+    carbs: 66
+    fat: 21
+- meal: Salmon & Carrot Mash
+  time: dinner
+  image: 
+    https://qnlcyahsjuladxeiehcq.supabase.co/storage/v1/object/public/new-meal-images/WEB/Salmon%20&%20Carrot%20Mash.JPG
+  macros:
+    calories: 632
+    protein: 38
+    carbs: 36
+    fat: 35
+- meal: Blackcurrant Overnight Oats
+  time: snack
+  image: 
+    https://qnlcyahsjuladxeiehcq.supabase.co/storage/v1/object/public/new-meal-images/WEB/Blackcurrant%20Overnight%20Oats.JPG
+  macros:
+    calories: 503
+    protein: 26
+    carbs: 66
+    fat: 11
